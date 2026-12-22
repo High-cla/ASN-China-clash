@@ -1,5 +1,5 @@
 # ASN Information in China. (https://github.com/High-cla/ASN-China-clash)
-# Last Updated: UTC 2026-12-19 19:36:41
+# Last Updated: UTC 2026-12-22 21:15:58
 # Made by Vincent / High-cla fork. All rights reserved.
 payload:
 - IP-ASN,3460
@@ -5101,7 +5101,6 @@ payload:
 - IP-ASN,155103
 - IP-ASN,197626
 - IP-ASN,198025
-- IP-ASN,198078
 - IP-ASN,198135
 - IP-ASN,198266
 - IP-ASN,198516
